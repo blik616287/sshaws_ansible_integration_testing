@@ -1,0 +1,3 @@
+[submodule "sshaws"]
+	path = sshaws
+	url = https://github.com/blik616287/sshaws.git

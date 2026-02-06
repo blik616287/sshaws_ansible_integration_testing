@@ -1,0 +1,20 @@
+---
+- name: Hello World via SSM
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Echo hello world (raw)
+      ansible.builtin.raw: echo "hello world!"
+      register: raw_result
+
+    - name: Show raw output
+      ansible.builtin.debug:
+        msg: "{{ raw_result.stdout }}"
+
+    - name: Echo hello world (command)
+      ansible.builtin.command: echo "hello world!"
+      register: cmd_result
+
+    - name: Show command output
+      ansible.builtin.debug:
+        msg: "{{ cmd_result.stdout }}"
