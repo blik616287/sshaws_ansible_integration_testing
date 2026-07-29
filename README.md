@@ -183,3 +183,7 @@ PLAY RECAP *********************************************************************
 172.20.21.106              : ok=4    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
 172.20.21.43               : ok=4    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Martin Forde <mforde84@gmail.com>, [Blik Labs](https://bliklabs.com).
